@@ -1,0 +1,19 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "bundler",
+    "strict": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "outDir": "dist",
+    "rootDir": ".",
+    "baseUrl": ".",
+    "paths": {
+      "@config/*": ["config/*"],
+      "@src/*": ["src/*"]
+    }
+  },
+  "include": ["src/**/*.ts", "config/**/*.ts", "tests/**/*.ts", "scripts/**/*.ts", "examples/**/*.ts"],
+  "exclude": ["node_modules", "dist"]
+}

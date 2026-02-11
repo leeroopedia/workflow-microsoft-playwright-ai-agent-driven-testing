@@ -1,0 +1,33 @@
+{
+  "name": "workflow-microsoft-playwright-ai-agent-driven-testing",
+  "version": "1.0.0",
+  "description": "AI agent-driven browser testing with Playwright using LLMs for natural language test automation",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:perform": "playwright test tests/perform/",
+    "test:expect": "playwright test tests/expect/",
+    "test:extract": "playwright test tests/extract/",
+    "test:debug": "playwright test --debug",
+    "validate": "tsx scripts/validate-setup.ts"
+  },
+  "keywords": [
+    "playwright",
+    "testing",
+    "ai",
+    "agent",
+    "llm",
+    "browser-testing",
+    "e2e",
+    "automation"
+  ],
+  "license": "Apache-2.0",
+  "dependencies": {
+    "@playwright/test": "^1.52.0",
+    "zod": "^3.24.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0"
+  }
+}
